@@ -1,0 +1,6 @@
+profile,label,thresholds,lost,none,new,kept
+balanced,Balanced,Standard-normal quartiles,0.25,0.25,0.25,0.25
+minus1_heavy,Lost-concentrated,Empirical quantiles,0.55,0.20,0.15,0.10
+zero_heavy,None-concentrated,Empirical quantiles,0.15,0.55,0.20,0.10
+plus1_heavy,New-concentrated,Empirical quantiles,0.10,0.15,0.55,0.20
+plus2_heavy,Kept-concentrated,Empirical quantiles,0.10,0.15,0.20,0.55
